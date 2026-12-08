@@ -68,6 +68,8 @@ Com a sua própria chave da API da Anthropic, o app pode analisar um aparelho em
 |---|---|
 | **Manual do usuário** (v0.8.3): como usar cada tela, privacidade, perguntas frequentes e glossário | [PDF](docs/Manual-do-usuario-v0.8.3.pdf) |
 | **Guia do técnico** (v0.8.3): roteiro de verificação da rede em 6 etapas e os 10 critérios de "rede OK" | [PDF](docs/Guia-do-tecnico-v0.8.3.pdf) |
+| **User manual** (v0.8.3, em inglês) | [PDF](docs/User-manual-v0.8.3-EN.pdf) |
+| **Technician guide** (v0.8.3, em inglês) | [PDF](docs/Technician-guide-v0.8.3-EN.pdf) |
 
 ---
 
