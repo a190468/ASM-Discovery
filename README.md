@@ -8,7 +8,7 @@ App gratuito para macOS que **descobre os aparelhos ligados à rede local**, aco
 
 Feito para técnicos de TI e suporte que não são especialistas em segurança: quem cuida da rede de casa, de um escritório pequeno ou de um cliente e quer saber **o que está conectado, o que está exposto e o que fazer a respeito**.
 
-> **Versão atual:** 0.8.1 · **Requisito:** macOS 13 (Ventura) ou mais novo · **Licença:** Apache 2.0
+> **Versão atual:** 0.8.3 · **Requisito:** macOS 13 (Ventura) ou mais novo · **Licença:** Apache 2.0
 
 *ASM* vem de *Attack Surface Management* (gestão da superfície de ataque): não se protege o que não se sabe que existe.
 
@@ -16,9 +16,9 @@ Feito para técnicos de TI e suporte que não são especialistas em segurança: 
 
 ## Baixar e instalar
 
-1. Abra a página de [Releases](../../releases/latest) e baixe o arquivo **`ASM-Discovery-0.8.1.dmg`**.
+1. Abra a página de [Releases](../../releases/latest) e baixe o arquivo **`ASM-Discovery-0.8.3.dmg`**.
 2. Abra o `.dmg` e arraste o app para a pasta **Aplicativos**.
-3. Abra o app. Como ele ainda não é notarizado pela Apple (assinatura *ad-hoc*), o macOS pode bloquear a primeira abertura. Para liberar:
+3. Abra o app. Como ele ainda não é assinado com certificado de desenvolvedor nem notarizado pela Apple (assinatura *ad-hoc*), o macOS pode bloquear a primeira abertura. Para liberar:
    - clique com o botão direito no app, escolha **Abrir** e confirme; **ou**
    - no Terminal: `xattr -dr com.apple.quarantine /Applications/ASMProto.app`
 4. No macOS 15 ou mais novo, clique em **Permitir** quando o sistema perguntar se o app pode encontrar aparelhos na rede local. Sem essa permissão, a lista fica vazia (Ajustes do Sistema › Privacidade e Segurança › Rede Local).
@@ -28,11 +28,11 @@ O aplicativo dentro do `.dmg` se chama **ASMProto**; os dados ficam em `~/Librar
 **Conferir o download (SHA-256):**
 
 ```
-3a37d382cdfd164a15c7ce09bcf0ccc18ed11c04325776128e4495f73f650d73  ASM-Discovery-0.8.1.dmg
+ad1a8474f5017d0056450e5a87161cebb6faba7aaabafc2a5749dff9e5aa34b2  ASM-Discovery-0.8.3.dmg
 ```
 
 ```bash
-shasum -a 256 ASM-Discovery-0.8.1.dmg
+shasum -a 256 ASM-Discovery-0.8.3.dmg
 ```
 
 ---
@@ -47,6 +47,8 @@ shasum -a 256 ASM-Discovery-0.8.1.dmg
 | **A rede está OK?** | O **Guia do técnico** conduz a verificação em 6 etapas, confere 10 critérios com os dados do app e gera um relatório de uma página para o cliente assinar. |
 
 Outros recursos: atende **várias redes e roteadores** (cada cliente ou unidade fica separado), lista de **aparelhos autorizados**, verificação do **roteador** e da **rede de visitantes**, comparação com a lista do **DHCP** e exportação em **CSV**.
+
+**Idioma:** o app funciona em **português do Brasil** ou em **inglês**. A pílula **PT/EN** na barra superior troca o idioma na hora, sem reabrir o app, e a escolha fica salva.
 
 ### Análise com IA (opcional)
 
@@ -64,8 +66,8 @@ Com a sua própria chave da API da Anthropic, o app pode analisar um aparelho em
 
 | Documento | Arquivo |
 |---|---|
-| **Manual do usuário** (v0.8.1): como usar cada tela, privacidade, perguntas frequentes e glossário | [PDF](docs/Manual-do-usuario-v0.8.1.pdf) |
-| **Guia do técnico** (v0.8.1): roteiro de verificação da rede em 6 etapas e os 10 critérios de "rede OK" | [PDF](docs/Guia-do-tecnico-v0.8.1.pdf) |
+| **Manual do usuário** (v0.8.3): como usar cada tela, privacidade, perguntas frequentes e glossário | [PDF](docs/Manual-do-usuario-v0.8.3.pdf) |
+| **Guia do técnico** (v0.8.3): roteiro de verificação da rede em 6 etapas e os 10 critérios de "rede OK" | [PDF](docs/Guia-do-tecnico-v0.8.3.pdf) |
 
 ---
 
