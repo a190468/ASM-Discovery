@@ -1,8 +1,8 @@
 # ASM - Discovery
 
-[![Assistir ao vídeo de demonstração do ASM - Discovery](media/video-capa.jpg)](media/ASM-Discovery-demo-v0.8.5.mp4)
+[![Assistir ao vídeo de demonstração do ASM - Discovery](media/video-capa.jpg)](https://youtu.be/8BE1cZUliDk)
 
-**▶ [Assistir ao vídeo de demonstração (2 min 44 s)](media/ASM-Discovery-demo-v0.8.5.mp4)** · *telas ilustrativas da versão 0.8.5*
+**▶ [Assistir ao vídeo de demonstração (2 min 44 s)](https://youtu.be/8BE1cZUliDk)** · *telas ilustrativas da versão 0.8.5*
 
 App gratuito para macOS que **descobre os aparelhos ligados à rede local**, acompanha o que muda neles e **aponta riscos de segurança com explicações diretas**.
 
